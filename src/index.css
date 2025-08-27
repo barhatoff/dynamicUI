@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+body {
+  font-size: var(--body-font-size);
+  background-color: var(--body-bg);
+  color: var(--body-font);
+  font-family: var(--body-font-family);
+  transition: 0.5s;
+}

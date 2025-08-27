@@ -23,8 +23,7 @@ The app supports three color modes:
 
 ### Demo
 
-Add a GIF or screenshot here if needed:  
-`![Demo](https://i.ibb.co/twDYcbtb/Screenshot-from-2025-08-27-21-47-55.png)`
+![Demo](https://i.ibb.co/twDYcbtb/Screenshot-from-2025-08-27-21-47-55.png)
 
 ### Installation
 

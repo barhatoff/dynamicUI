@@ -1,0 +1,56 @@
+export const constants = {
+  initialPallete: {
+    primary: {
+      header: "#e0e0e0",
+      body: "#f5f6f8",
+      content: "#FAFAFA",
+      fontColor: "#333333",
+      fontSize: "16px",
+      muiColor: "#5b5858",
+      fontFamily: `"Arial", "Helvetica", sans-serif`,
+    },
+    dark: {
+      header: "#2F2F2F",
+      body: "#5B5858",
+      content: "#5B5858",
+      fontColor: "#e0e0e0",
+      fontSize: "16px",
+      muiColor: "#FFFFFF",
+      fontFamily: `"Arial", "Helvetica", sans-serif`,
+    },
+    custom: {
+      header: "#0a3e1f",
+      body: "#3f7052",
+      content: "#3f7052",
+      fontColor: "#d6e3db",
+      fontSize: "16px",
+      muiColor: "#819e74",
+      fontFamily: `"Arial", "Helvetica", sans-serif`,
+    },
+  },
+
+  themeOptions: [
+    "header" as "header",
+    "content" as "content",
+    "fontColor" as "fontColor",
+    "muiColor" as "muiColor",
+  ],
+
+  fontStacks: [
+    `"Arial", "Helvetica", sans-serif`,
+    `"Verdana", "Geneva", sans-serif`,
+    `"Tahoma", "Geneva", sans-serif`,
+    `"Trebuchet MS", "Helvetica", sans-serif`,
+    `"Times New Roman", "Times", serif`,
+    `"Georgia", "Times New Roman", serif`,
+    `"Garamond", "Baskerville", serif`,
+    `"Courier New", "Courier", monospace`,
+    `"Lucida Console", "Monaco", monospace`,
+    `"Brush Script MT", cursive`,
+    `"Palatino Linotype", "Book Antiqua", Palatino, serif`,
+    `"Segoe UI", "Roboto", "Helvetica Neue", sans-serif`,
+    `"Optima", "Segoe", "Segoe UI", Candara, sans-serif`,
+    `"Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif`,
+    `"Rockwell", "Courier Bold", Courier, Georgia, Times, "Times New Roman", serif`,
+  ],
+};
